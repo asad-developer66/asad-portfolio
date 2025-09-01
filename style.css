@@ -1,0 +1,143 @@
+@font-face {
+    font-family: "Montserrat";
+    src: url(fonts/Montserrat-BlackItalic.ttf);
+}
+
+
+
+body {
+    background-color: rgb(246, 232, 177);
+    filter: contrast(200%);
+}
+
+#text {
+    /* Color name */
+
+    background-color: black !important;
+    color: blue;
+
+    /* Hexadacimal color */
+    background: #dbbfc9;
+    color: #e43131;
+
+    /* Rgb color */
+    background-color: rgb(22, 59, 88);
+    color: rgb(179, 129, 253) !important;
+
+    /* Rgba color */
+    background-color: rgba(22, 59, 88, 0.5);
+    color: rgba(188, 166, 25, 0.9);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+
+
+}
+
+
+.para {
+    background: hwb(255 22% 3%);
+    color: hsl(340, 100%, 91%);
+
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    margin: 15px;
+    padding: 13px;
+    font-size: 55px;
+    font-style: italic;
+}
+
+.buddy {
+    background-color: rgb(44, 34, 19);
+    color: #e8d2ff;
+    font-weight: bold;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+h2 {
+    background-color: hsl(205, 100%, 62%);
+}
+
+
+.fint {
+    background-color: rgba(45, 222, 244, 0.9);
+    color: rgba(10, 0, 177, 0.9);
+    font-style: italic;
+    font-weight: bold;
+    font-size: 22px;
+    text-decoration: overline;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+
+
+
+
+.list>li {
+
+    background: hwb(40 5% 16%);
+    color: hsl(255, 10%, 2%);
+}
+
+.junk {
+
+    background-color: rgba(102, 29, 99, 0.9);
+    color: rgba(12, 204, 149, 0.7);
+    word-spacing: 22px;
+}
+
+.place {
+
+    background-color: hsl(177, 50%, 40%);
+    color: hsla(205, 70%, 88%, 0.9);
+}
+
+.buter {
+    background-color: #0003a1;
+    color: beige;
+    text-transform: uppercase;
+    text-decoration: underline;
+
+}
+
+.pet {
+
+    background-color: rgba(100, 221, 244, 0.4);
+    color: rgba(10, 4, 177, 0.9);
+}
+
+.bill>p {
+    word-spacing: 22px;
+    letter-spacing: 2px;
+    line-height: 13em;
+
+}
+
+
+
+
+
+
+
+.fin {
+    background-color: yellow;
+    color: hwb(269 5% 23%);
+    text-transform: capitalize;
+    font-family: "Montserrat";
+
+}
+
+.uk {
+    background-color: #25af96;
+    font-family: "Dancing Script", cursive;
+
+}
+
+.pic {
+    font-family: "Permanent Marker", cursive;
+}
